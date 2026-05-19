@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M0,0h120v120h-120z"/>
+
+    <!-- Main Circle -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,25
+                          a35,35 0 1,1 0,70
+                          a35,35 0 1,1 0,-70"/>
+
+    <!-- Check -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M45,60 L55,70 L75,50"/>
+
+    <!-- Dots -->
+    <path
+        android:fillColor="#4CAF50"
+        android:fillAlpha="0.6"
+        android:pathData="M20,30a4,4 0 1,1 0.1,0z"/>
+
+    <path
+        android:fillColor="#4CAF50"
+        android:fillAlpha="0.5"
+        android:pathData="M95,25a3,3 0 1,1 0.1,0z"/>
+
+    <path
+        android:fillColor="#4CAF50"
+        android:fillAlpha="0.4"
+        android:pathData="M100,80a2.5,2.5 0 1,1 0.1,0z"/>
+
+    <path
+        android:fillColor="#4CAF50"
+        android:fillAlpha="0.5"
+        android:pathData="M30,95a3,3 0 1,1 0.1,0z"/>
+
+</vector>
